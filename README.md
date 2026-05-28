@@ -122,9 +122,9 @@ When to stop or adapt a primitive validation run:
 
 ### SHA-Pinned Dependencies
 This repo SHA-pins the following governance components:
-- `hummbl-base120-protocol` v1.0.0 (SHA: to be set after initial commit)
-- `hummbl-basen` v1.0.0 (SHA: to be set after initial commit)
-- `hummbl-living-ledgers` v1.0.0 (SHA: to be set after initial commit)
+- `hummbl-base120-protocol` v1.0.0 (SHA: f19619c)
+- `hummbl-basen` v1.0.0 (SHA: 78a2074)
+- `hummbl-living-ledgers` v1.0.0 (SHA: 0e5c6e0)
 
 See DEPENDENCIES.md for the dependency registry and verification procedures.
 

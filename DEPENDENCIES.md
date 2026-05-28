@@ -9,7 +9,7 @@ The 4-primitive system depends on three foundational HUMMBL repos. Dependencies 
 ### hummbl-base120-protocol
 - **Purpose**: Base120 Chat Protocol v1 governance components
 - **Current version**: 1.0.0
-- **SHA**: [To be set after initial commit]
+- **SHA**: f19619c89dc9f3f3b7142740454544e6ae91ba1a
 - **URL**: https://anvil.tail0ff7b3.ts.net/HUMMBL/hummbl-base120-protocol
 - **Provides**:
   - SY11 governance pattern
@@ -21,7 +21,7 @@ The 4-primitive system depends on three foundational HUMMBL repos. Dependencies 
 ### hummbl-basen
 - **Purpose**: BaseN transformation schema and validation
 - **Current version**: 1.0.0
-- **SHA**: [To be set after initial commit]
+- **SHA**: 78a20747f69860a208a67384eb2990ff01506abe
 - **URL**: https://anvil.tail0ff7b3.ts.net/HUMMBL/hummbl-basen
 - **Provides**:
   - BaseN transformation schema
@@ -34,7 +34,7 @@ The 4-primitive system depends on three foundational HUMMBL repos. Dependencies 
 ### hummbl-living-ledgers
 - **Purpose**: Governance component registry and templates
 - **Current version**: 1.0.0
-- **SHA**: [To be set after initial commit]
+- **SHA**: 0e5c6e0f46468d4ac6483cd5f039735dccc6b3f9
 - **URL**: https://anvil.tail0ff7b3.ts.net/HUMMBL/hummbl-living-ledgers
 - **Provides**:
   - Governance component schema
