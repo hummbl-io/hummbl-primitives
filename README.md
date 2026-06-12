@@ -164,6 +164,7 @@ Before validation, verify:
 - **Dependencies**: SHA-pins `hummbl-base120-protocol`, `hummbl-basen`, `hummbl-living-ledgers`
 - **Dependents**: None (foundational system)
 - **Related**: `hummbl-utf` (uses 4-primitive system for repo classification)
+- **Fleet Governance**: See `FLEET_GOVERNANCE.md` for how internal fleet governance patterns align with public HUMMBL primitives
 
 ## Governance
 
