@@ -193,7 +193,7 @@ Before validation, verify:
 
 ## License
 
-HUMMBL Research Institute proprietary.
+HUMMBL, LLC proprietary.
 
 ## Attribution
 
