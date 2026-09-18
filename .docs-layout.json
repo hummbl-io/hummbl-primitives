@@ -1,0 +1,10 @@
+{
+  "schema": "hummbl.docs-layout.v1",
+  "root_allow": [
+    "DEPENDENCIES.md",
+    "FLEET_GOVERNANCE.md",
+    "METADATA.md",
+    "PRIMITIVES.md"
+  ],
+  "exempt_dirs": []
+}
