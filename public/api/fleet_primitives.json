@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P1",
+    "name": "Bounded Workspace",
+    "tier": "Core Infrastructure",
+    "description": "Strict filesystem boundary enforcement restricting agent writes to authorized paths."
+  },
+  {
+    "id": "P2",
+    "name": "Append-Only Coordination Bus",
+    "tier": "Multi-Agent Coordination",
+    "description": "Deterministic TSV message log with cryptographic nonces, agent identity, and cross-machine sync."
+  },
+  {
+    "id": "P3",
+    "name": "Belonging as Knowledge Infrastructure (BKI)",
+    "tier": "Cognitive Foundation",
+    "description": "Relational substrate and Broccolilly multiplicative equation governing knowledge transfer."
+  },
+  {
+    "id": "P4",
+    "name": "Zero Marginal Cost Compute Floor",
+    "tier": "Economic Architecture",
+    "description": "Client-side static SPAs running at edge with zero recurring container or server costs."
+  },
+  {
+    "id": "P5",
+    "name": "Immutable Audit Ledger",
+    "tier": "Governance & Compliance",
+    "description": "Cryptographically verifiable receipts (Krineia, CLP, JCS-1) proving process compliance."
+  }
+]

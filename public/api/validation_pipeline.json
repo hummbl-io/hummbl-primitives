@@ -1,0 +1,44 @@
+[
+  {
+    "phase": 1,
+    "name": "Primitive Existence & Ordering Check",
+    "description": "Verifies that all 4 canonical files exist in the repository root in the exact specified order.",
+    "checks": [
+      "README.md exists",
+      "LICENSE exists",
+      "VERSION exists",
+      "AGENTS.md exists"
+    ]
+  },
+  {
+    "phase": 2,
+    "name": "Template Compliance & Semantic Check",
+    "description": "Parses headings and required sections across README.md, AGENTS.md, and validates VERSION SemVer format.",
+    "checks": [
+      "README has 6 sections",
+      "AGENTS has 10 sections",
+      "SemVer regex match",
+      "License text valid"
+    ]
+  },
+  {
+    "phase": 3,
+    "name": "Dependency Verification & SHA Pinning",
+    "description": "Validates that all external and cross-repo dependencies are explicitly SHA-pinned to immutable commits.",
+    "checks": [
+      "Dependencies table present",
+      "Valid 40-char SHA pins",
+      "No floating git heads or unpinned branches"
+    ]
+  },
+  {
+    "phase": 4,
+    "name": "Compliance Report & Coordination Bus Receipt",
+    "description": "Generates structured JSON & Markdown compliance report, calculates posture grade, and emits bus receipt.",
+    "checks": [
+      "JSON Schema conformance",
+      "Bus STATUS emission",
+      "Pass/Fail decision gate"
+    ]
+  }
+]

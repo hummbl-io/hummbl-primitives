@@ -1,0 +1,54 @@
+[
+  {
+    "order": 1,
+    "filename": "README.md",
+    "purpose": "Repo identity, purpose, and entry point.",
+    "required_sections": [
+      "Title and brief description",
+      "Purpose statement",
+      "Dependencies (with SHA pins)",
+      "Usage instructions",
+      "License information",
+      "Attribution (DeepSeek AI, academic foundations, HUMMBL, third-party)"
+    ],
+    "validation_rule": "Must exist in repo root; contains all 6 required sections; zero broken relative links."
+  },
+  {
+    "order": 2,
+    "filename": "LICENSE",
+    "purpose": "Legal and copyright framework governing distribution and commercial rights.",
+    "required_sections": [
+      "License grant / header",
+      "Copyright holder (HUMMBL, LLC or upstream author)",
+      "Liability disclaimer"
+    ],
+    "validation_rule": "Must match HUMMBL proprietary standard, Apache-2.0, or approved OSI text verbatim."
+  },
+  {
+    "order": 3,
+    "filename": "VERSION",
+    "purpose": "Semantic versioning tracking and immutable release demarcation.",
+    "required_sections": [
+      "MAJOR.MINOR.PATCH format string"
+    ],
+    "validation_rule": "Exact regex match `^[0-9]+\\.[0-9]+\\.[0-9]+$` with optional pre-release suffix."
+  },
+  {
+    "order": 4,
+    "filename": "AGENTS.md",
+    "purpose": "Agent guidance, execution boundaries, and governed session guardrails.",
+    "required_sections": [
+      "Identity & purpose",
+      "Machine identity",
+      "Agent role",
+      "Session rules",
+      "Branching and commit conventions",
+      "Testing conventions",
+      "Safety primitives usage",
+      "Multi-agent coordination",
+      "Conventions",
+      "Off-limits surfaces"
+    ],
+    "validation_rule": "Must exist; forbids committing directly to main; specifies signed commit conventions."
+  }
+]

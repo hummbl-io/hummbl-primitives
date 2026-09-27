@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HummblRepositoryComplianceReport",
+  "description": "Standard JSON Schema for HUMMBL 4-Primitive repository audit reports",
+  "type": "object",
+  "required": [
+    "repo_name",
+    "timestamp",
+    "auditor_id",
+    "overall_status",
+    "phases",
+    "score"
+  ],
+  "properties": {
+    "repo_name": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "auditor_id": {
+      "type": "string"
+    },
+    "overall_status": {
+      "type": "string",
+      "enum": [
+        "COMPLIANT",
+        "NON_COMPLIANT",
+        "WARNING"
+      ]
+    },
+    "score": {
+      "type": "integer"
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "name",
+          "passed",
+          "details"
+        ],
+        "properties": {
+          "phase": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "details": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
