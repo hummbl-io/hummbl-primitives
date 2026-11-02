@@ -80,7 +80,7 @@ Dependencies are hosted on Gitea (tailnet-only) to ensure:
 
 ## Dependency Licensing
 
-All foundational dependencies use the HUMMBL, LLC proprietary license. This ensures:
+All foundational dependencies use the HUMMBL proprietary license. This ensures:
 
 - **IP protection**: HUMMBL governance IP is protected
 - **Consistent licensing**: All dependencies have consistent licensing

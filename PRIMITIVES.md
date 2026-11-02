@@ -24,7 +24,7 @@ The 4-primitive system is the canonical governance standard for all HUMMBL repos
 ### 2. LICENSE
 **Purpose**: Legal framework for the repo
 **Options**:
-- HUMMBL, LLC proprietary (default for HUMMBL governance IP)
+- HUMMBL proprietary (default for HUMMBL governance IP)
 - Apache 2.0 (for open-source distribution)
 - Other OSI-approved licenses (with operator approval)
 
@@ -198,5 +198,5 @@ The 4-primitive system applies Base120 Chat Protocol v1 governance components:
 This system builds on:
 - **DeepSeek AI**: Base120 Chat Protocol v1 governance pattern
 - **Academic foundations**: Semantic versioning, governance theory
-- **HUMMBL, LLC**: 4-primitive system design, validation pipeline
+- **HUMMBL**: 4-primitive system design, validation pipeline
 - **Third-party**: Open-source tooling for validation scripts
