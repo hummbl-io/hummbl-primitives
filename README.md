@@ -168,7 +168,7 @@ Before validation, verify:
 
 ## Governance
 
-- Maintained under HUMMBL Gitea governance on Anvil
+- Maintained under HUMMBL governance; canonical repo is on GitHub (hummbl-io org)
 - Changes should use branches, pull requests, and bus receipts for consequential updates
 - Do not add secrets, credentials, private keys, or unreviewed vendor code
 
