@@ -18,13 +18,9 @@ The 4-primitive system provides canonical governance for HUMMBL repos through a 
 - License information
 - Attribution section (if applicable)
 
-### 2. LICENSE
-**Purpose**: Legal terms for the repo
-**Requirements**:
-- Clear license specification
-- Copyright notice
-- License text or reference
-- Attribution requirements (if applicable)
+### 2. License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
 
 ### 3. VERSION
 **Purpose**: Semantic version tracking
