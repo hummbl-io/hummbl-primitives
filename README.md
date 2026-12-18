@@ -20,7 +20,7 @@ The 4-primitive system provides canonical governance for HUMMBL repos through a 
 
 ### 2. License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Dual-licensed under MIT OR Apache-2.0 — see [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT), and [LICENSE-APACHE](LICENSE-APACHE).
 
 ### 3. VERSION
 **Purpose**: Semantic version tracking
@@ -189,7 +189,7 @@ Before validation, verify:
 
 ## License
 
-HUMMBL proprietary.
+Dual-licensed under MIT OR Apache-2.0 — see [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT), and [LICENSE-APACHE](LICENSE-APACHE).
 
 ## Attribution
 
